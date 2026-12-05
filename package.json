@@ -31,8 +31,8 @@
     "yargs": "18.2.0"
   },
   "devDependencies": {
-    "@babel/cli": "8.1.0",
-    "@babel/core": "8.1.3",
+    "@babel/cli": "8.1.4",
+    "@babel/core": "8.1.4",
     "@babel/node": "8.1.2",
     "@babel/plugin-proposal-class-properties": "7.18.6",
     "@babel/plugin-proposal-numeric-separator": "7.18.6",
@@ -45,8 +45,8 @@
     "@types/node": "26.6.11",
     "@types/yargs": "17.0.35",
     "@willbooster/oxlint-config": "1.4.9",
-    "@willbooster/wb": "24.3.3",
-    "lefthook": "2.2.3",
+    "@willbooster/wb": "24.3.4",
+    "lefthook": "2.2.4",
     "oxlint": "1.95.0",
     "oxlint-tsgolint": "7.0.2009"
   }
